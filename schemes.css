@@ -1,0 +1,861 @@
+/*==================================================
+            AGRISMART - SCHEMES.CSS
+        Developer : Krish Patel
+        Version : 1.0
+====================================================*/
+
+/*==================================================
+                VARIABLES
+====================================================*/
+
+:root{
+
+    --scheme-primary:#2E7D32;
+    --scheme-secondary:#43A047;
+    --scheme-accent:#66BB6A;
+
+    --scheme-bg:#F7FBF8;
+    --scheme-card:#FFFFFF;
+
+    --scheme-text:#1F2937;
+    --scheme-light:#6B7280;
+
+    --scheme-border:rgba(46,125,50,.12);
+
+    --scheme-shadow:
+        0 18px 40px rgba(46,125,50,.10);
+
+    --scheme-radius:22px;
+
+    --scheme-transition:.35s ease;
+
+}
+
+/*==================================================
+                COMMON
+====================================================*/
+
+.schemes-hero,
+.schemes-introduction,
+.featured-schemes,
+.eligibility,
+.scheme-benefits,
+.application-process,
+.documents,
+.faq-section,
+.cta-section{
+
+    position:relative;
+
+}
+
+.featured-schemes,
+.application-process{
+
+    background:var(--scheme-bg);
+
+}
+
+.section-header{
+
+    max-width:760px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+}
+
+.section-subtitle{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    background:#E8F5E9;
+
+    color:var(--scheme-primary);
+
+    font-weight:700;
+
+}
+
+.section-title{
+
+    margin-top:18px;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    color:var(--scheme-text);
+
+    font-weight:800;
+
+}
+
+.section-description{
+
+    margin-top:18px;
+
+    color:var(--scheme-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                HERO
+====================================================*/
+
+.schemes-hero{
+
+    position:relative;
+
+    min-height:75vh;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(
+
+        rgba(0,0,0,.65),
+
+        rgba(0,0,0,.65)
+
+    ),
+
+    url("schemes-banner.jpg")
+
+    center/cover no-repeat;
+
+}
+
+.schemes-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(
+
+        circle at top right,
+
+        rgba(102,187,106,.25),
+
+        transparent 60%
+
+    );
+
+}
+
+.schemes-hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:760px;
+
+    color:#fff;
+
+}
+
+.schemes-hero h1{
+
+    font-size:clamp(3rem,6vw,4.8rem);
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:#fff;
+
+    text-shadow:
+
+        0 5px 15px rgba(0,0,0,.4);
+
+}
+
+.schemes-hero p{
+
+    margin-top:25px;
+
+    line-height:1.9;
+
+    color:#F5F5F5;
+
+    text-shadow:
+
+        0 2px 10px rgba(0,0,0,.35);
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+            INTRODUCTION
+====================================================*/
+
+.schemes-introduction{
+
+    background:#FFFFFF;
+
+}
+
+/*==================================================
+                SCHEME CARDS
+====================================================*/
+
+.scheme-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.scheme-card{
+
+    background:var(--scheme-card);
+
+    border:1px solid var(--scheme-border);
+
+    border-radius:24px;
+
+    padding:35px 30px;
+
+    text-align:center;
+
+    box-shadow:var(--scheme-shadow);
+
+    transition:var(--scheme-transition);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.scheme-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+        0 28px 50px
+
+        rgba(46,125,50,.18);
+
+}
+
+.scheme-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        var(--scheme-primary),
+
+        var(--scheme-accent)
+
+    );
+
+    transition:.45s;
+
+}
+
+.scheme-card:hover::before{
+
+    left:0;
+
+}
+
+/*==================================================
+                CARD ICON
+====================================================*/
+
+.scheme-card i{
+
+    width:80px;
+
+    height:80px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:
+
+        rgba(46,125,50,.1);
+
+    color:var(--scheme-primary);
+
+    font-size:2.6rem;
+
+    transition:var(--scheme-transition);
+
+}
+
+.scheme-card:hover i{
+
+    background:var(--scheme-primary);
+
+    color:#fff;
+
+    transform:rotate(8deg) scale(1.1);
+
+}
+
+/*==================================================
+                CARD CONTENT
+====================================================*/
+
+.scheme-card h3{
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+    color:var(--scheme-text);
+
+    margin-bottom:15px;
+
+}
+
+.scheme-card p{
+
+    color:var(--scheme-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+            FEATURED SECTION
+====================================================*/
+
+.featured-schemes{
+
+    background:var(--scheme-bg);
+
+}
+
+/*==================================================
+        GUIDE GRID (Eligibility / Benefits / Documents)
+====================================================*/
+
+.guide-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.guide-card{
+
+    background:var(--scheme-card);
+
+    border:1px solid var(--scheme-border);
+
+    border-radius:24px;
+
+    padding:35px 28px;
+
+    text-align:center;
+
+    box-shadow:var(--scheme-shadow);
+
+    transition:var(--scheme-transition);
+
+}
+
+.guide-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 28px 50px
+        rgba(46,125,50,.18);
+
+}
+
+.guide-card i{
+
+    font-size:3rem;
+
+    color:var(--scheme-primary);
+
+    margin-bottom:22px;
+
+    transition:transform .35s ease;
+
+}
+
+.guide-card:hover i{
+
+    transform:scale(1.15) rotate(6deg);
+
+}
+
+.guide-card h3{
+
+    font-size:1.35rem;
+
+    font-weight:700;
+
+    color:var(--scheme-text);
+
+    margin-bottom:15px;
+
+}
+
+.guide-card p{
+
+    color:var(--scheme-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+        SECTION BACKGROUNDS
+====================================================*/
+
+.eligibility{
+
+    background:#FFFFFF;
+
+}
+
+.scheme-benefits{
+
+    background:var(--scheme-bg);
+
+}
+
+.documents{
+
+    background:#FFFFFF;
+
+}
+
+/*==================================================
+        APPLICATION PROCESS
+====================================================*/
+
+.process-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(240px,1fr));
+
+    gap:30px;
+
+}
+
+.process-card{
+
+    position:relative;
+
+    background:var(--scheme-card);
+
+    border:1px solid var(--scheme-border);
+
+    border-radius:24px;
+
+    padding:35px 28px;
+
+    text-align:center;
+
+    box-shadow:var(--scheme-shadow);
+
+    transition:var(--scheme-transition);
+
+}
+
+.process-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.process-card span{
+
+    width:70px;
+
+    height:70px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:var(--scheme-primary);
+
+    color:#fff;
+
+    font-size:1.6rem;
+
+    font-weight:700;
+
+}
+
+.process-card h3{
+
+    font-size:1.35rem;
+
+    margin-bottom:15px;
+
+    color:var(--scheme-text);
+
+}
+
+.process-card p{
+
+    color:var(--scheme-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                    FAQ
+====================================================*/
+
+.faq-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    background:var(--scheme-card);
+
+    border:1px solid var(--scheme-border);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:20px;
+
+    box-shadow:var(--scheme-shadow);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 28px;
+
+    font-size:1.05rem;
+
+    font-weight:600;
+
+    color:var(--scheme-text);
+
+    transition:var(--scheme-transition);
+
+}
+
+.faq-question:hover{
+
+    color:var(--scheme-primary);
+
+}
+
+.faq-question i{
+
+    font-size:1.5rem;
+
+    color:var(--scheme-primary);
+
+    transition:.3s;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .35s ease;
+
+}
+
+.faq-answer p{
+
+    padding:0 28px 24px;
+
+    color:var(--scheme-light);
+
+    line-height:1.8;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:220px;
+
+}
+
+.faq-item.active .faq-question i{
+
+    transform:rotate(45deg);
+
+}
+
+/*==================================================
+                CTA SECTION
+====================================================*/
+
+.cta-section{
+
+    background:linear-gradient(
+
+        135deg,
+
+        var(--scheme-primary),
+
+        var(--scheme-secondary)
+
+    );
+
+    padding:100px 0;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.cta-content{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.cta-subtitle{
+
+    display:inline-block;
+
+    padding:10px 24px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.15);
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+.cta-content h2{
+
+    font-size:clamp(2rem,4vw,3.2rem);
+
+    margin-bottom:20px;
+
+    font-weight:800;
+
+}
+
+.cta-content p{
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+                RESPONSIVE
+====================================================*/
+
+@media (max-width:992px){
+
+    .scheme-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .scheme-grid,
+
+    .guide-grid,
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .cta-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .scheme-card{
+
+        padding:28px 22px;
+
+    }
+
+    .scheme-card h3{
+
+        font-size:1.3rem;
+
+    }
+
+    .scheme-card i{
+
+        width:70px;
+
+        height:70px;
+
+        font-size:2.2rem;
+
+    }
+
+    .process-card{
+
+        padding:28px 22px;
+
+    }
+
+    .process-card span{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:1.4rem;
+
+    }
+
+    .faq-question{
+
+        padding:18px 20px;
+
+        font-size:1rem;
+
+    }
+
+    .faq-answer p{
+
+        padding:0 20px 20px;
+
+    }
+
+}
+
+/*==================================================
+                END OF FILE
+====================================================*/

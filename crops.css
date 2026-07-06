@@ -1,0 +1,1749 @@
+/*==================================================
+            AGRISMART - CROPS.CSS
+            Developer : Krish Patel
+            Version : 2.0
+====================================================*/
+
+/*==================================================
+                ROOT VARIABLES
+====================================================*/
+
+:root{
+
+    --crop-primary:#2E7D32;
+    --crop-secondary:#43A047;
+    --crop-accent:#81C784;
+
+    --crop-bg:#F8FCF8;
+    --crop-card:#FFFFFF;
+
+    --crop-text:#1F2937;
+    --crop-text-light:#6B7280;
+
+    --crop-border:rgba(46,125,50,.12);
+
+    --crop-radius:22px;
+
+    --crop-shadow:
+        0 15px 40px rgba(46,125,50,.08);
+
+    --crop-transition:.35s ease;
+
+}
+
+/*==================================================
+                PAGE SECTIONS
+====================================================*/
+
+.crop-hero,
+.crop-intro,
+.crop-navigation,
+.crop-details,
+.farming-calendar,
+.crop-faq,
+.crop-cta{
+
+    padding:100px 0;
+
+}
+
+/*==================================================
+                HERO SECTION
+====================================================*/
+
+.crop-hero{
+
+    position:relative;
+
+    min-height:75vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.58),
+            rgba(0,0,0,.58)
+        ),
+        url("crop-banner.jpg")
+        center/cover no-repeat;
+
+}
+
+.crop-hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(129,199,132,.25),
+            transparent 55%
+        );
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:850px;
+
+    margin:auto;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.hero-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 26px;
+
+    margin-bottom:28px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.20);
+
+    backdrop-filter:blur(12px);
+
+    font-size:.95rem;
+
+    font-weight:600;
+
+}
+
+.hero-content h1{
+
+    margin-bottom:22px;
+
+    font-size:clamp(2.8rem,5vw,4.7rem);
+
+    font-weight:800;
+
+    color:#fff;
+
+}
+
+.hero-content p{
+
+    max-width:720px;
+
+    margin:0 auto 40px;
+
+    line-height:1.9;
+
+    font-size:1.08rem;
+
+    color:rgba(255,255,255,.92);
+
+}
+
+/*==================================================
+                HERO BUTTONS
+====================================================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+.primary-btn,
+
+.secondary-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:15px 34px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:var(--crop-transition);
+
+}
+
+.primary-btn{
+
+    background:var(--crop-primary);
+
+    color:#fff;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-5px);
+
+    background:var(--crop-secondary);
+
+}
+
+.secondary-btn{
+
+    border:2px solid var(--crop-primary);
+
+    color:var(--crop-primary);
+
+}
+
+.secondary-btn:hover{
+
+    background:var(--crop-primary);
+
+    color:#fff;
+
+}
+
+/*==================================================
+                INTRO SECTION
+====================================================*/
+
+.crop-intro{
+
+    background:var(--crop-bg);
+
+}
+
+.section-header{
+
+    max-width:780px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+}
+
+.section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 22px;
+
+    margin-bottom:20px;
+
+    border-radius:50px;
+
+    background:#E8F5E9;
+
+    color:var(--crop-primary);
+
+    font-size:.95rem;
+
+    font-weight:700;
+
+}
+
+.section-header h2{
+
+    margin-bottom:18px;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    color:var(--crop-text);
+
+    font-weight:800;
+
+}
+
+.section-header p{
+
+    color:var(--crop-text-light);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+/*==================================================
+                CROP NAVIGATION
+====================================================*/
+
+.crop-navigation{
+
+    background:#fff;
+
+}
+
+.crop-tabs{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:24px;
+
+    margin-top:60px;
+
+}
+
+.crop-tab{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:28px 20px;
+
+    border:none;
+
+    border-radius:var(--crop-radius);
+
+    background:var(--crop-card);
+
+    color:var(--crop-text);
+
+    cursor:pointer;
+
+    box-shadow:var(--crop-shadow);
+
+    transition:var(--crop-transition);
+
+    overflow:hidden;
+
+}
+
+.crop-tab::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--crop-primary);
+
+    transform:scaleX(0);
+
+    transition:var(--crop-transition);
+
+}
+
+.crop-tab:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 25px 45px rgba(46,125,50,.15);
+
+}
+
+.crop-tab:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.crop-tab i{
+
+    font-size:2.2rem;
+
+    color:var(--crop-primary);
+
+    transition:var(--crop-transition);
+
+}
+
+.crop-tab span{
+
+    font-size:1.05rem;
+
+    font-weight:700;
+
+}
+
+.crop-tab.active{
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    var(--crop-primary),
+
+    var(--crop-secondary)
+
+    );
+
+    color:#fff;
+
+}
+
+.crop-tab.active::before{
+
+    transform:scaleX(1);
+
+    background:#fff;
+
+}
+
+.crop-tab.active i{
+
+    color:#fff;
+
+    transform:scale(1.1);
+
+}
+
+/*==================================================
+            DYNAMIC CONTENT
+====================================================*/
+
+.crop-details{
+
+    background:var(--crop-bg);
+
+}
+
+#cropContent{
+
+    min-height:700px;
+
+    transition:
+
+    opacity .35s ease,
+
+    transform .35s ease;
+
+}
+
+/*==================================================
+                INTRO SECTION
+====================================================*/
+
+.crop-intro{
+
+    background:var(--crop-bg);
+
+}
+
+.section-header{
+
+    max-width:780px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+}
+
+.section-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 22px;
+
+    margin-bottom:20px;
+
+    border-radius:50px;
+
+    background:#E8F5E9;
+
+    color:var(--crop-primary);
+
+    font-size:.95rem;
+
+    font-weight:700;
+
+}
+
+.section-header h2{
+
+    margin-bottom:18px;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    color:var(--crop-text);
+
+    font-weight:800;
+
+}
+
+.section-header p{
+
+    color:var(--crop-text-light);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+/*==================================================
+                CROP NAVIGATION
+====================================================*/
+
+.crop-navigation{
+
+    background:#fff;
+
+}
+
+.crop-tabs{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:24px;
+
+    margin-top:60px;
+
+}
+
+.crop-tab{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:28px 20px;
+
+    border:none;
+
+    border-radius:var(--crop-radius);
+
+    background:var(--crop-card);
+
+    color:var(--crop-text);
+
+    cursor:pointer;
+
+    box-shadow:var(--crop-shadow);
+
+    transition:var(--crop-transition);
+
+    overflow:hidden;
+
+}
+
+.crop-tab::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--crop-primary);
+
+    transform:scaleX(0);
+
+    transition:var(--crop-transition);
+
+}
+
+.crop-tab:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 25px 45px rgba(46,125,50,.15);
+
+}
+
+.crop-tab:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.crop-tab i{
+
+    font-size:2.2rem;
+
+    color:var(--crop-primary);
+
+    transition:var(--crop-transition);
+
+}
+
+.crop-tab span{
+
+    font-size:1.05rem;
+
+    font-weight:700;
+
+}
+
+.crop-tab.active{
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    var(--crop-primary),
+
+    var(--crop-secondary)
+
+    );
+
+    color:#fff;
+
+}
+
+.crop-tab.active::before{
+
+    transform:scaleX(1);
+
+    background:#fff;
+
+}
+
+.crop-tab.active i{
+
+    color:#fff;
+
+    transform:scale(1.1);
+
+}
+
+/*==================================================
+            DYNAMIC CONTENT
+====================================================*/
+
+.crop-details{
+
+    background:var(--crop-bg);
+
+}
+
+#cropContent{
+
+    min-height:700px;
+
+    transition:
+
+    opacity .35s ease,
+
+    transform .35s ease;
+
+}
+
+/*==================================================
+                FARMING CALENDAR
+====================================================*/
+
+.calendar-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.calendar-card{
+
+    background:var(--crop-card);
+
+    border:1px solid var(--crop-border);
+
+    border-radius:var(--crop-radius);
+
+    padding:30px 25px;
+
+    text-align:center;
+
+    box-shadow:var(--crop-shadow);
+
+    transition:var(--crop-transition);
+
+}
+
+.calendar-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 22px 45px rgba(46,125,50,.15);
+
+}
+
+.calendar-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:0 auto 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#E8F5E9;
+
+    font-size:2rem;
+
+}
+
+.calendar-card h3{
+
+    margin-bottom:15px;
+
+    color:var(--crop-text);
+
+    font-size:1.25rem;
+
+    font-weight:700;
+
+}
+
+.calendar-card p{
+
+    margin-bottom:10px;
+
+    color:var(--crop-text-light);
+
+    line-height:1.7;
+
+}
+
+/*==================================================
+                    FAQ
+====================================================*/
+
+.faq-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    margin-bottom:20px;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:var(--crop-card);
+
+    border:1px solid var(--crop-border);
+
+    box-shadow:var(--crop-shadow);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:24px 28px;
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    color:var(--crop-text);
+
+    font-size:1.05rem;
+
+    font-weight:600;
+
+}
+
+.faq-question i{
+
+    font-size:1.4rem;
+
+    color:var(--crop-primary);
+
+    transition:.3s;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .35s ease;
+
+}
+
+.faq-answer p{
+
+    padding:0 28px 25px;
+
+    color:var(--crop-text-light);
+
+    line-height:1.8;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:250px;
+
+}
+
+.faq-item.active .faq-question i{
+
+    transform:rotate(45deg);
+
+}
+
+/*==================================================
+                    CTA
+====================================================*/
+
+.crop-cta{
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--crop-primary),
+    var(--crop-secondary));
+
+}
+
+.cta-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:70px 40px;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.cta-card i{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+
+}
+
+.cta-card h2{
+
+    font-size:clamp(2rem,4vw,3.2rem);
+
+    margin-bottom:20px;
+
+    font-weight:800;
+
+}
+
+.cta-card p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+    line-height:1.9;
+
+    opacity:.95;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+                RESPONSIVE
+====================================================*/
+
+@media(max-width:992px){
+
+    .crop-header{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .calendar-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .protection-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .crop-hero{
+
+        min-height:65vh;
+
+        text-align:center;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .primary-btn,
+
+    .secondary-btn{
+
+        width:100%;
+
+    }
+
+    .crop-tabs{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .info-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .calendar-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .farmer-tip{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        text-align:center;
+
+    }
+
+    .cta-card{
+
+        padding:55px 25px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .crop-tabs{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .crop-card{
+
+        padding:25px;
+
+    }
+
+    .faq-question{
+
+        padding:18px 20px;
+
+        font-size:1rem;
+
+    }
+
+    .faq-answer p{
+
+        padding:0 20px 20px;
+
+    }
+
+}
+
+/*==================================================
+            PREMIUM CROP LAYOUT
+====================================================*/
+
+.crop-panel{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:45px;
+
+    animation:fadeCrop .5s ease;
+
+}
+
+/*==================================================
+                HEADER
+====================================================*/
+
+.crop-header{
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+.crop-header-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.crop-header-left h2{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    color:var(--crop-text);
+
+    line-height:1.2;
+
+}
+
+.crop-description{
+
+    font-size:1.08rem;
+
+    line-height:1.9;
+
+    color:var(--crop-text-light);
+
+}
+
+.crop-header-right{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+/*==================================================
+                IMAGE
+====================================================*/
+
+.crop-image{
+
+    width:100%;
+
+    max-width:500px;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:
+
+    0 20px 45px rgba(46,125,50,.15);
+
+}
+
+.crop-image img{
+
+    width:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.crop-image:hover img{
+
+    transform:scale(1.06);
+
+}
+
+/*==================================================
+            QUICK INFO
+====================================================*/
+
+.quick-info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:22px;
+
+}
+
+.quick-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    text-align:center;
+
+    border:1px solid rgba(46,125,50,.10);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+}
+
+.quick-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+
+    0 22px 40px rgba(46,125,50,.12);
+
+}
+
+.quick-card i{
+
+    font-size:2.3rem;
+
+    color:var(--crop-primary);
+
+    margin-bottom:15px;
+
+}
+
+.quick-card h4{
+
+    margin-bottom:10px;
+
+    color:var(--crop-primary);
+
+    font-size:1rem;
+
+}
+
+.quick-card p{
+
+    color:var(--crop-text-light);
+
+    line-height:1.6;
+
+}
+
+/*==================================================
+                CROP SECTIONS
+====================================================*/
+
+.crop-section{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(46,125,50,.08);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.05);
+
+}
+
+.section-heading{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:35px;
+
+}
+
+.section-heading i{
+
+    width:55px;
+
+    height:55px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--crop-primary),
+        var(--crop-secondary)
+    );
+
+    color:#fff;
+
+    font-size:1.6rem;
+
+}
+
+.section-heading h3{
+
+    font-size:1.7rem;
+
+    font-weight:700;
+
+    color:var(--crop-text);
+
+}
+
+/*==================================================
+                INFORMATION GRID
+====================================================*/
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+.info-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    padding:24px;
+
+    border-radius:18px;
+
+    background:#F8FFF8;
+
+    border:1px solid rgba(46,125,50,.10);
+
+    transition:.35s;
+
+}
+
+.info-item:hover{
+
+    transform:translateY(-6px);
+
+    background:#fff;
+
+    box-shadow:0 20px 35px rgba(46,125,50,.10);
+
+}
+
+.info-item h4{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    color:var(--crop-primary);
+
+}
+
+.info-item p{
+
+    color:var(--crop-text-light);
+
+    line-height:1.8;
+
+    font-size:.97rem;
+
+}
+
+/*==================================================
+            PROTECTION GRID
+====================================================*/
+
+.protection-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:24px;
+
+}
+
+.protection-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    border:1px solid rgba(46,125,50,.10);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    transition:.35s;
+
+}
+
+.protection-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 40px rgba(46,125,50,.12);
+
+}
+
+.protection-icon{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    margin-bottom:20px;
+
+    background:#E8F5E9;
+
+}
+
+.protection-icon i{
+
+    font-size:2rem;
+
+    color:var(--crop-primary);
+
+}
+
+.protection-card h4{
+
+    margin-bottom:18px;
+
+    color:var(--crop-primary);
+
+    font-size:1.15rem;
+
+    font-weight:700;
+
+}
+
+.protection-card ul{
+
+    list-style:none;
+
+    margin:0;
+
+    padding:0;
+
+}
+
+.protection-card li{
+
+    position:relative;
+
+    padding-left:22px;
+
+    margin-bottom:12px;
+
+    color:var(--crop-text-light);
+
+    line-height:1.7;
+
+}
+
+.protection-card li::before{
+
+    content:"✔";
+
+    position:absolute;
+
+    left:0;
+
+    color:var(--crop-secondary);
+
+    font-weight:700;
+
+}
+
+/*==================================================
+            HARVEST & STORAGE
+====================================================*/
+
+.crop-section:last-of-type{
+
+    margin-bottom:10px;
+
+}
+
+/*==================================================
+                FARMER TIP
+====================================================*/
+
+.farmer-tip{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:linear-gradient(
+        135deg,
+        var(--crop-primary),
+        var(--crop-secondary)
+    );
+
+    color:#fff;
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-shadow:
+    0 25px 50px rgba(46,125,50,.20);
+
+}
+
+.farmer-tip::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-60px;
+
+    right:-60px;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+}
+
+.tip-icon{
+
+    width:90px;
+
+    height:90px;
+
+    min-width:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+}
+
+.tip-icon i{
+
+    font-size:2.8rem;
+
+    color:#FFD54F;
+
+}
+
+.tip-content{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.tip-content h3{
+
+    margin-bottom:12px;
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+}
+
+.tip-content p{
+
+    font-size:1rem;
+
+    line-height:1.9;
+
+    color:rgba(255,255,255,.95);
+
+}
+
+/*==================================================
+                RESPONSIVE
+====================================================*/
+
+@media(max-width:992px){
+
+    .crop-header{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .crop-header-right{
+
+        order:-1;
+
+    }
+
+    .quick-info-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .protection-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .info-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .quick-info-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .crop-section{
+
+        padding:28px;
+
+    }
+
+    .crop-header-left h2{
+
+        font-size:2.3rem;
+
+    }
+
+    .section-heading{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .farmer-tip{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .tip-icon{
+
+        margin-bottom:10px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .crop-panel{
+
+        gap:30px;
+
+    }
+
+    .crop-header{
+
+        gap:25px;
+
+    }
+
+    .crop-image{
+
+        border-radius:18px;
+
+    }
+
+    .quick-card{
+
+        padding:22px;
+
+    }
+
+    .info-item{
+
+        padding:20px;
+
+    }
+
+    .protection-card{
+
+        padding:22px;
+
+    }
+
+    .farmer-tip{
+
+        padding:25px;
+
+    }
+
+}
+
+/*==================================================
+                END PREMIUM SECTION
+====================================================*/
+
+/*==================================================
+                END OF FILE
+====================================================*/

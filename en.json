@@ -1,0 +1,1255 @@
+{
+    "meta_title": "AgriSmart | Smart Farming Portal",
+
+    "logo_text": "AgriSmart",
+
+    "nav_home": "Home",
+    "nav_crops": "Crops",
+    "nav_weather": "Weather",
+    "nav_market": "Market",
+    "nav_schemes": "Schemes",
+    "nav_equipment": "Equipment",
+    "nav_about": "About",
+    "nav_contact": "Contact",
+
+    "hero_badge": "🌾 Smart Agriculture Platform",
+
+    "hero_title": "Smart Farming For A Better Future",
+
+    "hero_description": "AgriSmart is your all-in-one farming companion. Explore crop information, live weather, market prices, government schemes and modern farming equipment in one place.",
+
+    "hero_explore": "Explore Now",
+
+    "hero_about": "Learn More",
+
+    "explore_subtitle": "Explore",
+
+    "explore_title": "Explore AgriSmart",
+
+    "explore_description": "Everything you need for modern farming, all in one place.",
+
+    "card_crops_title": "Crops",
+
+    "card_crops_description": "Learn about crops, cultivation, fertilizers, irrigation, diseases and harvesting.",
+
+    "card_weather_title": "Weather",
+
+    "card_weather_description": "Check live weather, temperature, humidity, rainfall and forecasts.",
+
+    "card_market_title": "Market Prices",
+
+    "card_market_description": "View daily agricultural market prices and commodity updates.",
+
+    "card_schemes_title": "Government Schemes",
+
+    "card_schemes_description": "Explore subsidies, insurance, loans and farmer welfare schemes.",
+
+    "card_equipment_title": "Equipment",
+
+    "card_equipment_description": "Discover modern farming machinery, tractors, tools and equipment.",
+
+    "card_about_title": "About",
+
+    "card_about_description": "Learn more about AgriSmart, our mission, vision and developer.",
+
+    "card_contact_title": "Contact",
+
+    "card_contact_description": "Contact us for support, suggestions and valuable feedback.",
+
+    "why_subtitle": "Why Us",
+
+    "why_title": "Why Choose AgriSmart?",
+
+    "why_description": "Designed to make farming easier, smarter and more productive.",
+
+    "why_crop_title": "Complete Crop Guide",
+
+    "why_crop_desc": "Easy-to-understand crop information for every farmer.",
+
+    "why_weather_title": "Live Weather",
+
+    "why_weather_desc": "Get accurate weather forecasts for better farming decisions.",
+
+    "why_market_title": "Daily Market Prices",
+
+    "why_market_desc": "Stay updated with the latest agricultural market prices.",
+
+    "why_scheme_title": "Government Support",
+
+    "why_scheme_desc": "Find useful government schemes and subsidies in one place.",
+
+    "stat_crop": "Crop Guides",
+
+    "stat_weather": "Weather Updates",
+
+    "stat_scheme": "Government Schemes",
+
+    "stat_farmers": "Farmers Benefited",
+
+    "cta_subtitle": "Start Your Smart Farming Journey",
+
+    "cta_title": "Empower Your Farming With AgriSmart",
+
+    "cta_description": "Discover crop information, weather forecasts, market prices, farming equipment and government schemes—all in one place.",
+
+    "cta_crops": "Explore Crops",
+
+    "cta_contact": "Contact Us",
+
+    "footer_about": "AgriSmart is a modern agriculture portal created to help farmers with reliable crop guidance, weather information, market prices and government schemes.",
+
+    "footer_links": "Quick Links",
+
+    "footer_contact": "Contact",
+
+    "footer_location": "Bhesan, Junagadh, Gujarat",
+
+    "footer_follow": "Follow Me",
+
+    "footer_copyright": "© 2026 AgriSmart. All Rights Reserved.",
+
+    "footer_developer": "Designed & Developed by Krish Patel",
+
+  "crops_meta_title": "Crop Information | AgriSmart",
+
+  "crop_badge": "🌾 Complete Farming Guide",
+  "crop_title": "Crop Information",
+  "crop_description": "Learn everything about wheat, rice, cotton and groundnut including cultivation, irrigation, fertilizers, diseases and harvesting.",
+  "crop_button": "Explore Crops",
+
+  "intro_subtitle": "Agriculture",
+  "intro_title": "Smart Crop Management",
+  "intro_description": "Healthy crops are the foundation of successful farming. Learn cultivation methods, irrigation, fertilizer management, pest control and harvesting techniques.",
+
+  "crop_selector_subtitle": "Select Crop",
+  "crop_selector_title": "Explore Crop Information",
+  "crop_selector_description": "Choose any crop below to view complete cultivation guidance.",
+
+  "tab_wheat": "Wheat",
+  "tab_rice": "Rice",
+  "tab_cotton": "Cotton",
+  "tab_groundnut": "Groundnut",
+
+  "calendar_subtitle": "Farming Calendar",
+  "calendar_title": "Crop Calendar",
+  "calendar_description": "Recommended sowing and harvesting periods for major crops.",
+
+  "calendar_crop": "Crop",
+  "calendar_sowing": "Sowing",
+  "calendar_harvest": "Harvest",
+
+  "calendar_wheat": "Wheat",
+  "calendar_rice": "Rice",
+  "calendar_cotton": "Cotton",
+  "calendar_groundnut": "Groundnut",
+
+  "fertilizer_subtitle": "Nutrition",
+  "fertilizer_title": "Fertilizer Guide",
+  "fertilizer_description": "Proper nutrient management improves crop growth, increases yield and maintains healthy soil.",
+
+  "organic_title": "Organic Fertilizers",
+  "organic_description": "Farmyard manure, compost, vermicompost and green manure improve soil fertility and increase organic matter.",
+
+  "chemical_title": "Chemical Fertilizers",
+  "chemical_description": "Apply Nitrogen (N), Phosphorus (P) and Potassium (K) according to soil test recommendations.",
+
+  "micronutrient_title": "Micronutrients",
+  "micronutrient_description": "Zinc, Sulphur, Boron and Iron are essential for healthy crop development.",
+
+  "irrigation_subtitle": "Water Management",
+  "irrigation_title": "Irrigation Guide",
+  "irrigation_description": "Efficient irrigation practices help conserve water while improving crop productivity.",
+
+  "drip_title": "Drip Irrigation",
+  "drip_description": "Delivers water directly to plant roots, reducing water wastage and improving efficiency.",
+
+  "sprinkler_title": "Sprinkler Irrigation",
+  "sprinkler_description": "Suitable for many crops and provides uniform water distribution.",
+
+  "surface_title": "Surface Irrigation",
+  "surface_description": "Traditional irrigation method used where sufficient water is available.",
+
+  "protection_subtitle": "Crop Protection",
+  "protection_title": "Pest & Disease Management",
+  "protection_description": "Early detection and integrated pest management help protect crops and improve yields.",
+
+  "pest_title": "Pest Monitoring",
+  "pest_description": "Inspect fields regularly and identify pest attacks at an early stage.",
+
+  "disease_title": "Disease Prevention",
+  "disease_description": "Use disease-resistant varieties, crop rotation and healthy cultivation practices.",
+
+  "ipm_title": "Integrated Pest Management",
+  "ipm_description": "Combine biological, cultural and chemical control methods for sustainable farming.",
+
+  "faq_subtitle": "Questions",
+"faq_title": "Frequently Asked Questions",
+"faq_description": "Find answers to common farming and crop cultivation questions.",
+
+"faq_q1": "Which crop is best for black soil?",
+"faq_a1": "Black soil is highly suitable for cotton, soybean, wheat and several pulse crops because of its excellent moisture retention capacity.",
+
+"faq_q2": "Why is soil testing important?",
+"faq_a2": "Soil testing helps identify nutrient deficiencies and recommends the correct fertilizer dosage for better crop production.",
+
+"faq_q3": "Which irrigation method saves the most water?",
+"faq_a3": "Drip irrigation is one of the most water-efficient irrigation methods because it delivers water directly to the root zone.",
+
+"crop_cta_subtitle": "Continue Your Farming Journey",
+"crop_cta_title": "Explore More Smart Farming Resources",
+"crop_cta_description": "Discover live weather updates, market prices, farming equipment and government schemes to improve your farming decisions.",
+
+"crop_cta_weather": "Weather",
+"crop_cta_market": "Market Prices",
+
+"basic_information": "Basic Information",
+"cultivation_guide": "Cultivation Guide",
+"protection": "Pest & Disease Management",
+"harvest_storage": "Harvest & Storage",
+"farmer_tip": "Farmer Tip",
+
+"scientific_name": "Scientific Name",
+"family": "Family",
+"crop_type": "Crop Type",
+"growing_season": "Growing Season",
+"duration": "Duration",
+
+"soil": "Suitable Soil",
+"climate": "Climate",
+"temperature": "Temperature",
+"rainfall": "Rainfall",
+"sowing": "Sowing Time",
+"seed_rate": "Seed Rate",
+"spacing": "Spacing",
+"fertilizer": "Fertilizer",
+"irrigation": "Irrigation",
+
+"common_diseases": "Common Diseases",
+"common_pests": "Common Pests",
+"prevention": "Prevention",
+
+"harvesting": "Harvesting",
+"maturity": "Maturity",
+"expected_yield": "Expected Yield",
+"storage": "Storage",
+
+  "weather_meta_title": "Weather | AgriSmart",
+
+  "weather_badge": "🌦 Live Weather Updates",
+
+  "weather_title": "Smart Weather Forecast",
+
+  "weather_description": "Get accurate weather forecasts, rainfall prediction, temperature, humidity and farming advice for better agricultural planning.",
+
+  "weather_check": "Check Weather",
+
+  "weather_forecast": "View Forecast",
+
+  "search_subtitle": "Search",
+
+  "search_title": "Search Weather",
+
+  "search_description": "Search any city to get live weather information, forecasts and agricultural recommendations.",
+
+  "search_placeholder": "Enter City Name",
+
+  "search_button": "Search",
+
+  "current_location": "Current Location",
+
+  "feels_like": "Feels Like",
+
+  "last_updated": "Last Updated",
+
+  "weather_status": "Status",
+
+  "humidity": "Humidity",
+
+  "wind_speed": "Wind Speed",
+
+  "visibility": "Visibility",
+
+  "pressure": "Pressure",
+
+  "sunrise": "Sunrise",
+
+  "sunset": "Sunset",
+
+  "rain_probability": "Rain Chance",
+
+  "uv_index": "UV Index",
+  "hourly_subtitle": "Today",
+
+"hourly_title": "24-Hour Weather Forecast",
+
+"hourly_description": "View the weather forecast for the next 24 hours to plan your farming activities.",
+
+"weekly_subtitle": "Upcoming Weather",
+
+"weekly_title": "5-Day Forecast",
+
+"weekly_description": "Check the weather forecast for the next five days and prepare your farming schedule.",
+
+"advisory_subtitle": "Agriculture",
+
+"advisory_title": "Smart Farming Advisory",
+
+"advisory_description": "Weather-based recommendations help farmers take better decisions for irrigation, pesticide spraying and harvesting.",
+
+"spraying_title": "Spraying",
+
+"harvesting_title": "Harvesting",
+
+"tips_subtitle": "Safety Tips",
+
+"tips_title": "Weather Protection Tips",
+
+"tips_description": "Follow these simple tips to protect yourself and your crops from changing weather conditions.",
+
+"tip_heat_title": "High Temperature",
+
+"tip_heat_description": "Irrigate crops during early morning or evening to reduce water loss.",
+
+"tip_rain_title": "Heavy Rain",
+
+"tip_rain_description": "Ensure proper drainage to prevent waterlogging in fields.",
+
+"tip_wind_title": "Strong Wind",
+
+"tip_wind_description": "Avoid spraying pesticides during strong winds and support young plants.",
+
+"weather_faq_subtitle": "Questions",
+
+"weather_faq_title": "Frequently Asked Questions",
+
+"weather_faq_description": "Find answers to common questions related to weather forecasts and agriculture.",
+
+"weather_faq_q1": "How often is weather data updated?",
+
+"weather_faq_a1": "Weather information is updated regularly using the OpenWeatherMap API.",
+
+"weather_faq_q2": "Why is weather important for farming?",
+
+"weather_faq_a2": "Weather affects irrigation, sowing, spraying, harvesting and overall crop growth.",
+
+"weather_faq_q3": "Can I search weather for any city?",
+
+"weather_faq_a3": "Yes. Simply enter the city name and click the Search button.",
+
+"weather_cta_subtitle": "Stay Updated",
+
+"weather_cta_title": "Make Better Farming Decisions",
+
+"weather_cta_description": "Check weather every day before irrigation, spraying and harvesting to improve crop productivity.",
+
+"weather_cta_market": "Market Prices",
+
+"weather_cta_schemes": "Government Schemes",
+
+"loading_weather": "Loading weather...",
+
+"city_not_found": "City not found.",
+
+"search_city": "Search City",
+
+"location_error": "Unable to access your location.",
+
+"geolocation_not_supported": "Geolocation is not supported by your browser.",
+
+"network_error": "Unable to fetch weather data.",
+
+"good_for_irrigation": "Weather is suitable for irrigation.",
+
+"delay_irrigation": "Rain is expected. Delay irrigation.",
+
+"good_for_spraying": "Weather is suitable for pesticide spraying.",
+
+"avoid_spraying": "Avoid spraying due to strong winds.",
+
+"good_for_harvest": "Weather is suitable for harvesting.",
+
+"delay_harvest": "Rain is expected. Delay harvesting.",
+
+"high_humidity": "High humidity detected. Harvest after crops become dry.",
+
+"last_search": "Last Searched City",
+
+"today": "Today",
+
+"tomorrow": "Tomorrow",
+
+"updated_now": "Updated Just Now",
+
+"clear_sky": "Clear Sky",
+
+"few_clouds": "Few Clouds",
+
+"scattered_clouds": "Scattered Clouds",
+
+"broken_clouds": "Broken Clouds",
+
+"overcast_clouds": "Overcast Clouds",
+
+"light_rain": "Light Rain",
+
+"moderate_rain": "Moderate Rain",
+
+"heavy_rain": "Heavy Rain",
+
+"thunderstorm": "Thunderstorm",
+
+"mist": "Mist",
+
+"fog": "Fog",
+
+"snow": "Snow",
+
+"market_meta_title": "Market Information | AgriSmart",
+
+"market_badge": "📈 Smart Market Guide",
+
+"market_title": "Market Information",
+
+"market_description": "Explore crop market information, average price ranges, seasonal trends, market demand and farmer selling tips to make informed decisions.",
+
+"market_explore": "Explore Market",
+
+"market_overview_btn": "Market Overview",
+
+"market_intro_subtitle": "Agricultural Markets",
+
+"market_intro_title": "Understanding Crop Markets",
+
+"market_intro_description": "Understanding market demand, seasonal trends and average crop prices helps farmers make better selling decisions and maximize profits.",
+
+"market_cards_subtitle": "Crop Markets",
+
+"market_cards_title": "Market Information",
+
+"market_cards_description": "Explore average market prices, demand levels and seasonal trends for major crops.",
+
+"crop_wheat": "Wheat",
+
+"crop_rice": "Rice",
+
+"crop_cotton": "Cotton",
+
+"crop_groundnut": "Groundnut",
+
+"season": "Season",
+
+"season_rabi": "Rabi",
+
+"season_kharif": "Kharif",
+
+"average_price": "Average Price",
+
+"demand": "Demand",
+
+"high": "High",
+
+"medium": "Medium",
+
+"trend_stable": "🟢 Stable",
+
+"trend_growing": "📈 Growing",
+
+"trend_variable": "🔄 Variable",
+
+"trend_good": "⭐ Good",
+
+"overview_subtitle": "Overview",
+
+"overview_title": "Crop Market Overview",
+
+"overview_description": "Average market price ranges and seasonal trends for major agricultural crops.",
+
+"table_crop": "Crop",
+
+"table_season": "Season",
+
+"table_price": "Average Price",
+
+"table_trend": "Trend",
+
+"trend_subtitle": "Market Trends",
+
+"trend_title": "Market Insights",
+
+"high_demand_title": "High Demand",
+
+"high_demand_desc": "Wheat and Groundnut generally experience strong demand after harvest.",
+
+"price_fluctuation_title": "Price Fluctuation",
+
+"price_fluctuation_desc": "Cotton prices can change depending on export demand and weather conditions.",
+
+"seasonal_title": "Seasonal Effect",
+
+"seasonal_desc": "Crop prices usually change during harvesting and festival seasons.",
+
+"storage_title": "Storage Advice",
+
+"storage_desc": "Proper storage allows farmers to sell crops when market prices are more favorable.",
+
+"tips_subtitle_market": "Farmer Tips",
+
+"tips_title_market": "Smart Selling Tips",
+
+"selling_tip_1": "Clean and grade crops before selling.",
+
+"selling_tip_2": "Compare prices across nearby markets before making a decision.",
+
+"selling_tip_3": "Store crops properly to maintain quality and reduce losses.",
+
+"selling_tip_4": "Check Government MSP announcements before selling your produce.",
+
+"market_faq_subtitle": "Questions",
+
+"market_faq_title": "Frequently Asked Questions",
+
+"market_faq_description": "Find answers to common questions related to crop markets and selling.",
+
+"market_faq_q1": "What is MSP?",
+
+"market_faq_a1": "MSP (Minimum Support Price) is the minimum price announced by the Government to protect farmers from distress selling.",
+
+"market_faq_q2": "Why do crop prices change?",
+
+"market_faq_a2": "Crop prices change due to supply, demand, weather conditions, transportation costs, storage availability and market arrivals.",
+
+"market_faq_q3": "When is the best time to sell crops?",
+
+"market_faq_a3": "Selling after proper drying, grading and comparing nearby market prices often helps farmers receive better returns.",
+
+"market_cta_subtitle": "Plan Before You Sell",
+
+"market_cta_title": "Make Better Market Decisions",
+
+"market_cta_description": "Use crop information, weather forecasts and market knowledge together to improve your farming income.",
+
+"market_cta_weather": "Weather",
+
+"market_cta_crops": "Crop Information",
+
+"equipment_meta_title": "Farming Equipment | AgriSmart",
+
+"equipment_badge": "🚜 Modern Agriculture",
+
+"equipment_title": "Farming Equipment",
+
+"equipment_description": "Discover modern agricultural machinery, irrigation systems, smart farming technologies and essential farm tools to improve productivity and efficiency.",
+
+"equipment_explore": "Explore Equipment",
+
+"technology_btn": "Smart Technology",
+
+"equipment_intro_subtitle": "Agricultural Machinery",
+
+"equipment_intro_title": "Modern Farming Equipment",
+
+"equipment_intro_description": "Modern agricultural equipment helps farmers increase productivity, reduce labor, save time and improve farming efficiency.",
+
+"equipment_category_subtitle": "Categories",
+
+"equipment_category_title": "Essential Farming Equipment",
+
+"equipment_category_description": "Explore commonly used agricultural machinery and equipment that make farming easier and more productive.",
+
+"tractor_title": "Tractor",
+
+"tractor_description": "Used for ploughing, transporting, cultivating and operating farm implements.",
+
+"harvester_title": "Harvester",
+
+"harvester_description": "Harvests crops quickly while reducing labor and harvesting time.",
+
+"seed_drill_title": "Seed Drill",
+
+"seed_drill_description": "Places seeds uniformly at the correct depth and spacing for better germination.",
+
+"rotavator_title": "Rotavator",
+
+"rotavator_description": "Prepares fine seedbeds by breaking and mixing soil efficiently.",
+
+"drone_title": "Agriculture Drone",
+
+"drone_description": "Used for crop monitoring, spraying pesticides and field mapping.",
+
+"sprayer_title": "Power Sprayer",
+
+"sprayer_description": "Efficiently sprays pesticides, herbicides and fertilizers across crops.",
+
+"technology_subtitle": "Innovation",
+
+"technology_title": "Smart Farming Technologies",
+
+"technology_description": "Modern technologies help farmers monitor crops, reduce costs and improve productivity.",
+
+"gps_title": "GPS Farming",
+
+"gps_description": "GPS technology improves field mapping, navigation and precision farming.",
+
+"sensor_title": "Smart Sensors",
+
+"sensor_description": "Sensors monitor soil moisture, temperature and crop health in real time.",
+
+"weather_station_title": "Weather Monitoring",
+
+"weather_station_description": "Weather stations provide valuable climate information for better farming decisions.",
+
+"mobile_apps_title": "Mobile Agriculture Apps",
+
+"mobile_apps_description": "Agriculture apps help farmers access weather, crop and market information anytime.",
+
+"maintenance_subtitle": "Maintenance",
+
+"maintenance_title": "Equipment Maintenance Guide",
+
+"daily_check_title": "Daily Inspection",
+
+"daily_check_description": "Check tyres, fuel, brakes, belts and controls before operating equipment.",
+
+"oil_change_title": "Oil Change",
+
+"oil_change_description": "Replace engine oil and filters according to the manufacturer's schedule.",
+
+"cleaning_title": "Cleaning",
+
+"cleaning_description": "Remove mud, dust and crop residue after every use.",
+
+"service_title": "Regular Service",
+
+"service_description": "Service equipment regularly to improve performance and increase lifespan.",
+
+"safety_subtitle": "Safety",
+
+"safety_title": "Farm Safety Tips",
+
+"helmet_title": "Wear Safety Gear",
+
+"helmet_description": "Always wear gloves, boots and other protective equipment while operating machinery.",
+
+"machine_title": "Machine Safety",
+
+"machine_description": "Switch off machines before cleaning, repairing or adjusting them.",
+
+"first_aid_title": "First Aid",
+
+"first_aid_description": "Keep a first aid kit available while working on the farm.",
+
+"hydration_title": "Stay Hydrated",
+
+"hydration_description": "Drink plenty of water and avoid working during extreme heat.",
+
+"equipment_faq_subtitle": "Questions",
+
+"equipment_faq_title": "Frequently Asked Questions",
+
+"equipment_faq_description": "Find answers to common questions about agricultural machinery and equipment.",
+
+"equipment_faq_q1": "Which machine is best for small farms?",
+
+"equipment_faq_a1": "Power tillers, mini tractors and small seed drills are excellent choices for small farms because they are affordable and easy to operate.",
+
+"equipment_faq_q2": "How often should farm equipment be serviced?",
+
+"equipment_faq_a2": "Follow the manufacturer's service schedule. Regular inspection, lubrication and timely oil changes improve equipment performance.",
+
+"equipment_faq_q3": "Why is drip irrigation beneficial?",
+
+"equipment_faq_a3": "Drip irrigation delivers water directly to plant roots, reduces water wastage and improves crop productivity.",
+
+"equipment_cta_subtitle": "Upgrade Your Farm",
+
+"equipment_cta_title": "Choose the Right Equipment for Better Farming",
+
+"equipment_cta_description": "Modern equipment, smart technology and proper maintenance help improve productivity, reduce costs and make farming easier.",
+
+"equipment_cta_crops": "Crop Information",
+
+"equipment_cta_weather": "Weather",
+
+"schemes_meta_title": "Government Schemes | AgriSmart",
+
+"schemes_badge": "🏛 Government Support",
+
+"schemes_title": "Government Schemes",
+
+"schemes_description": "Discover important agricultural schemes, subsidies and financial assistance offered by the Government of India and Gujarat to support farmers.",
+
+"schemes_explore": "Explore Schemes",
+
+"schemes_eligibility": "Check Eligibility",
+
+"schemes_intro_subtitle": "Farmer Welfare",
+
+"schemes_intro_title": "Agricultural Support Schemes",
+
+"schemes_intro_description": "Government schemes provide financial assistance, insurance, subsidies and modern farming support to improve farmers' income and productivity.",
+
+"featured_subtitle": "Featured Schemes",
+
+"featured_title": "Popular Government Schemes",
+
+"featured_description": "Learn about major agricultural schemes available for farmers across India.",
+
+"pmkisan_title": "PM-KISAN",
+
+"pmkisan_description": "Eligible farmers receive financial assistance of ₹6,000 per year directly into their bank accounts.",
+
+"pmfby_title": "PM Fasal Bima Yojana",
+
+"pmfby_description": "Provides crop insurance to protect farmers from losses caused by natural calamities.",
+
+"pmksy_title": "PM Krishi Sinchai Yojana",
+
+"pmksy_description": "Promotes efficient irrigation systems and better water management practices.",
+
+"smam_title": "SMAM",
+
+"smam_description": "Provides subsidies for purchasing modern agricultural machinery and equipment.",
+
+"soil_title": "Soil Health Card",
+
+"soil_description": "Helps farmers understand soil fertility and nutrient requirements for better crop production.",
+
+"ikhedut_title": "iKhedut Portal",
+
+"ikhedut_description": "Gujarat Government portal for applying online for agricultural subsidy and farmer welfare schemes.",
+
+"eligibility_subtitle": "Eligibility",
+
+"eligibility_title": "Who Can Apply?",
+
+"eligibility_description": "Different government schemes have different eligibility criteria, but most are designed to support registered farmers.",
+
+"eligibility_farmer": "Registered Farmer",
+
+"eligibility_farmer_desc": "Applicant must be a registered farmer with valid agricultural land records.",
+
+"eligibility_aadhar": "Aadhaar Linked",
+
+"eligibility_aadhar_desc": "Aadhaar card should be linked with the farmer's bank account.",
+
+"eligibility_land": "Land Records",
+
+"eligibility_land_desc": "Valid land ownership or cultivation documents may be required.",
+
+"eligibility_bank": "Bank Account",
+
+"eligibility_bank_desc": "An active bank account is required to receive financial benefits.",
+
+"benefits_subtitle": "Benefits",
+
+"benefits_title": "Advantages of Government Schemes",
+
+"benefit_financial": "Financial Support",
+
+"benefit_financial_desc": "Direct financial assistance and subsidies reduce farming expenses.",
+
+"benefit_insurance": "Crop Protection",
+
+"benefit_insurance_desc": "Crop insurance protects farmers from natural disasters and crop losses.",
+
+"benefit_equipment": "Modern Equipment",
+
+"benefit_equipment_desc": "Subsidies help farmers purchase advanced agricultural machinery.",
+
+"benefit_productivity": "Better Productivity",
+
+"benefit_productivity_desc": "Improved farming practices increase crop yield and farmer income.",
+
+"application_subtitle": "Application",
+
+"application_title": "How to Apply",
+
+"step1_title": "Check Eligibility",
+
+"step1_desc": "Verify that you meet the eligibility requirements of the selected scheme.",
+
+"step2_title": "Prepare Documents",
+
+"step2_desc": "Keep Aadhaar, bank account, land records and other required documents ready.",
+
+"step3_title": "Submit Application",
+
+"step3_desc": "Apply online or visit the nearest agriculture office to submit your application.",
+
+"step4_title": "Receive Benefits",
+
+"step4_desc": "After approval, financial assistance or subsidies will be credited to your account.",
+
+"documents_subtitle": "Documents",
+
+"documents_title": "Required Documents",
+
+"document1": "Aadhaar Card",
+
+"document2": "Bank Passbook",
+
+"document3": "Land Ownership Record",
+
+"document4": "Passport Size Photograph",
+
+"schemes_faq_subtitle": "Questions",
+
+"schemes_faq_title": "Frequently Asked Questions",
+
+"schemes_faq_description": "Find answers to common questions about government agricultural schemes.",
+
+"schemes_faq_q1": "Who can apply for government schemes?",
+
+"schemes_faq_a1": "Registered farmers who meet the eligibility criteria of the respective scheme can apply.",
+
+"schemes_faq_q2": "Are these schemes free to apply?",
+
+"schemes_faq_a2": "Most government agricultural schemes can be applied for free through official portals or agriculture offices.",
+
+"schemes_faq_q3": "Can I apply online?",
+
+"schemes_faq_a3": "Yes. Many schemes can be applied for online through official government websites such as PM-KISAN and iKhedut.",
+
+"schemes_cta_subtitle": "Government Support",
+
+"schemes_cta_title": "Take Advantage of Government Schemes",
+
+"schemes_cta_description": "Explore available agricultural schemes, complete your application and improve your farming journey with government support.",
+
+"schemes_cta_equipment": "Equipment",
+
+"schemes_cta_contact": "Contact Us",
+
+"about_meta_title": "About Us | AgriSmart",
+
+"about_badge": "🌱 Smart Agriculture",
+
+"about_title": "About AgriSmart",
+
+"about_description": "AgriSmart is a modern farming platform designed to help farmers with crop information, weather updates, market insights, farming equipment and government schemes.",
+
+"about_explore": "Learn More",
+
+"about_contact": "Contact Us",
+
+"about_story_subtitle": "Our Story",
+
+"about_story_title": "Empowering Farmers Through Technology",
+
+"about_story_description1": "AgriSmart was created with the vision of making modern agricultural information accessible to every farmer. We believe technology can simplify farming and improve productivity.",
+
+"about_story_description2": "Our platform combines crop information, weather forecasts, market information, farming equipment and government schemes into one easy-to-use website.",
+
+"mission_subtitle": "Our Purpose",
+
+"mission_title": "Mission & Vision",
+
+"mission_description": "We aim to support farmers with reliable, simple and modern agricultural information.",
+
+"our_mission_title": "Our Mission",
+
+"our_mission_description": "To provide farmers with accurate crop information, weather updates, market knowledge and government schemes through a single digital platform.",
+
+"our_vision_title": "Our Vision",
+
+"our_vision_description": "To become a trusted digital companion for farmers by promoting smart, sustainable and technology-driven farming.",
+
+"values_subtitle": "Our Values",
+
+"values_title": "What We Believe",
+
+"value_trust_title": "Trust",
+
+"value_trust_description": "Providing reliable agricultural information from trusted sources.",
+
+"value_innovation_title": "Innovation",
+
+"value_innovation_description": "Encouraging farmers to adopt modern and smart farming methods.",
+
+"value_community_title": "Community",
+
+"value_community_description": "Supporting farmers by sharing useful agricultural knowledge and resources.",
+
+"features_subtitle": "Features",
+
+"features_title": "What AgriSmart Offers",
+
+"features_description": "AgriSmart provides everything farmers need in one place to make informed agricultural decisions.",
+
+"feature_crop_title": "Crop Information",
+
+"feature_crop_description": "Complete cultivation guides for major crops.",
+
+"feature_weather_title": "Weather Forecast",
+
+"feature_weather_description": "Live weather updates and farming advisories.",
+
+"feature_market_title": "Market Information",
+
+"feature_market_description": "Daily agricultural market information for farmers.",
+
+"feature_equipment_title": "Farm Equipment",
+
+"feature_equipment_description": "Modern agricultural machinery and farming tools.",
+
+"feature_scheme_title": "Government Schemes",
+
+"feature_scheme_description": "Important farmer welfare schemes and subsidies.",
+
+"feature_mobile_title": "Mobile Friendly",
+
+"feature_mobile_description": "Responsive design for mobile, tablet and desktop.",
+
+"stat_modules": "Smart Modules",
+
+"stat_languages": "Languages",
+
+"stat_availability": "Information Access",
+
+"stat_responsive": "Responsive Design",
+
+"choose_subtitle": "Why Choose Us",
+
+"choose_title": "Why Farmers Trust AgriSmart",
+
+"choose_easy_title": "Easy to Use",
+
+"choose_easy_description": "Simple interface designed for every farmer.",
+
+"choose_language_title": "Bilingual Support",
+
+"choose_language_description": "Available in English and Gujarati.",
+
+"choose_update_title": "Updated Information",
+
+"choose_update_description": "Regularly updated farming resources.",
+
+"choose_secure_title": "Reliable Platform",
+
+"choose_secure_description": "Accurate and trustworthy agricultural information.",
+
+"future_subtitle": "Future Vision",
+
+"future_title": "Our Future Goals",
+
+"future_ai_title": "AI Farming",
+
+"future_ai_description": "Introduce AI-powered farming recommendations.",
+
+"future_chatbot_title": "Smart Chatbot",
+
+"future_chatbot_description": "Provide instant answers and farming assistance anytime.",
+
+"future_expand_title": "Expand Services",
+
+"future_expand_description": "Add more crops, states and agricultural resources in the future.",
+
+"about_faq_subtitle": "Questions",
+
+"about_faq_title": "Frequently Asked Questions",
+
+"about_faq_description": "Learn more about AgriSmart and how it helps farmers.",
+
+"about_faq_q1": "What is AgriSmart?",
+
+"about_faq_a1": "AgriSmart is a digital farming platform that provides crop information, weather forecasts, market information, farming equipment details and government scheme information in one place.",
+
+"about_faq_q2": "Is AgriSmart free to use?",
+
+"about_faq_a2": "Yes. AgriSmart is completely free and designed to help every farmer access useful agricultural information.",
+
+"about_faq_q3": "Which languages are available?",
+
+"about_faq_a3": "AgriSmart currently supports English and Gujarati for a better user experience.",
+
+"about_cta_subtitle": "Join Our Mission",
+
+"about_cta_title": "Let's Build a Smarter Future for Farming",
+
+"about_cta_description": "Explore AgriSmart and discover smart agricultural solutions that help farmers make better decisions every day.",
+
+"about_cta_contact": "Contact Us",
+
+"about_cta_home": "Back to Home",
+
+"contact_meta_title": "Contact Us | AgriSmart",
+
+"contact_badge": "📞 Get in Touch",
+
+"contact_title": "Contact AgriSmart",
+
+"contact_description": "We'd love to hear from you. Share your questions, suggestions or feedback, and we'll do our best to help you with smart farming information.",
+
+"contact_message": "Send Message",
+
+"contact_info": "Contact Info",
+
+"contact_info_subtitle": "Contact Details",
+
+"contact_info_title": "We'd Love to Hear From You",
+
+"contact_info_description": "Reach out to us for farming guidance, suggestions, feedback or general inquiries.",
+
+"phone_title": "Phone",
+
+"email_title": "Email",
+
+"address_title": "Address",
+
+"address_value": "Junagadh, Gujarat, India",
+
+"hours_title": "Working Hours",
+
+"hours_value": "Monday - Saturday\n9:00 AM - 6:00 PM",
+
+"form_subtitle": "Send Message",
+
+"form_title": "Get in Touch",
+
+"form_description": "Fill out the form below and we'll get back to you as soon as possible.",
+
+"name_placeholder": "Your Name",
+
+"email_placeholder": "Your Email",
+
+"subject_placeholder": "Subject",
+
+"message_placeholder": "Write your message...",
+
+"send_button": "Send Message",
+
+"social_subtitle": "Follow Us",
+
+"social_title": "Stay Connected",
+
+"map_subtitle": "Our Location",
+
+"map_title": "Visit Our Office",
+
+"map_description": "Find us easily using the map below.",
+
+"office_subtitle": "Availability",
+
+"office_title": "Office Hours",
+
+"monday": "Monday",
+
+"tuesday": "Tuesday",
+
+"wednesday": "Wednesday",
+
+"thursday": "Thursday",
+
+"friday": "Friday",
+
+"saturday": "Saturday",
+
+"sunday": "Sunday",
+
+"closed": "Closed",
+
+"contact_faq_subtitle": "Questions",
+
+"contact_faq_title": "Frequently Asked Questions",
+
+"contact_faq_q1": "How can I contact AgriSmart?",
+
+"contact_faq_a1": "You can contact us through the contact form, email or phone number provided on this page.",
+
+"contact_faq_q2": "How quickly will I receive a reply?",
+
+"contact_faq_a2": "We usually respond within 24 to 48 hours after receiving your message.",
+
+"contact_faq_q3": "Can I send suggestions or feedback?",
+
+"contact_faq_a3": "Yes! We always welcome your suggestions and feedback to improve AgriSmart.",
+
+"contact_cta_subtitle": "Stay Connected",
+
+"contact_cta_title": "Let's Grow Agriculture Together",
+
+"contact_cta_description": "Have a question, suggestion or feedback? Contact AgriSmart today and help us build a smarter future for farmers.",
+
+"contact_cta_about": "About Us",
+
+"contact_cta_home": "Back to Home",
+
+"wheat_badge":"🌾 Rabi Crop",
+"wheat_title":"Wheat",
+"wheat_intro":"Wheat is one of India's major cereal crops grown during the Rabi season. It is widely used for flour, bread, biscuits and many other food products.",
+
+"wheat_scientific_name":"Triticum aestivum",
+"wheat_family":"Poaceae",
+"wheat_crop_type":"Cereal Crop",
+"wheat_season":"Rabi",
+"wheat_duration":"110–140 Days",
+
+"wheat_soil":"Well-drained loam to clay loam soil.",
+"wheat_climate":"Cool and dry climate.",
+"wheat_temperature":"15°C – 25°C",
+"wheat_rainfall":"50–100 cm",
+"wheat_sowing":"November – December",
+"wheat_seed_rate":"100–125 kg/hectare",
+"wheat_irrigation":"Provide 5–6 irrigations during critical growth stages.",
+"wheat_fertilizer":"Apply recommended NPK according to soil testing.",
+
+"wheat_disease_1":"Rust",
+"wheat_disease_2":"Loose Smut",
+"wheat_disease_3":"Powdery Mildew",
+
+"wheat_pest_1":"Aphids",
+"wheat_pest_2":"Armyworm",
+"wheat_pest_3":"Termites",
+
+"wheat_prevention_1":"Use certified seed",
+"wheat_prevention_2":"Follow crop rotation",
+"wheat_prevention_3":"Inspect field regularly",
+"wheat_prevention_4":"Apply pesticides only when required",
+
+"wheat_harvesting":"March – April",
+"wheat_maturity":"Golden yellow crop with hard grains.",
+"wheat_yield":"45–60 Quintals/Hectare",
+"wheat_storage":"Store in a clean, dry and moisture-free place.",
+
+"wheat_tip":"Timely irrigation during CRI and grain filling stages significantly improves wheat yield.",
+
+"rice_badge":"🌾 Kharif Crop",
+"rice_title":"Rice",
+"rice_intro":"Rice is the staple food crop of India. It grows best in warm and humid conditions with sufficient water availability.",
+
+"rice_scientific_name":"Oryza sativa",
+"rice_family":"Poaceae",
+"rice_crop_type":"Cereal Crop",
+"rice_season":"Kharif",
+"rice_duration":"120–150 Days",
+
+"rice_soil":"Clay and clay loam soil.",
+"rice_climate":"Warm and humid climate.",
+"rice_temperature":"20°C – 35°C",
+"rice_rainfall":"100–200 cm",
+"rice_sowing":"June – July",
+"rice_seed_rate":"25–30 kg/hectare",
+"rice_irrigation":"Maintain shallow standing water during vegetative growth.",
+"rice_fertilizer":"Apply balanced NPK fertilizer based on soil testing.",
+
+"rice_disease_1":"Blast",
+"rice_disease_2":"Brown Spot",
+"rice_disease_3":"Sheath Blight",
+
+"rice_pest_1":"Stem Borer",
+"rice_pest_2":"Leaf Folder",
+"rice_pest_3":"Brown Planthopper",
+
+"rice_prevention_1":"Use certified seed",
+"rice_prevention_2":"Maintain proper spacing",
+"rice_prevention_3":"Monitor fields regularly",
+"rice_prevention_4":"Use recommended pesticides when required",
+
+"rice_harvesting":"October – November",
+"rice_maturity":"80–85% grains become golden yellow.",
+"rice_yield":"40–70 Quintals/Hectare",
+"rice_storage":"Dry grains properly before storage.",
+
+"rice_tip":"Maintain proper water level and apply fertilizers according to soil testing for higher yields.",
+
+"cotton_badge":"☁ Cash Crop",
+"cotton_title":"Cotton",
+"cotton_intro":"Cotton is India's most important commercial fibre crop. It grows best in warm climates with fertile black soil and is widely used in the textile industry.",
+
+"cotton_scientific_name":"Gossypium hirsutum",
+"cotton_family":"Malvaceae",
+"cotton_crop_type":"Cash Crop",
+"cotton_season":"Kharif",
+"cotton_duration":"150–180 Days",
+
+"cotton_soil":"Deep black cotton soil with good drainage.",
+"cotton_climate":"Warm and sunny climate.",
+"cotton_temperature":"21°C – 30°C",
+"cotton_rainfall":"50–100 cm",
+"cotton_sowing":"May – July",
+"cotton_seed_rate":"15–20 kg/hectare",
+"cotton_irrigation":"Irrigate during flowering and boll development.",
+"cotton_fertilizer":"Apply balanced NPK fertilizer along with organic manure.",
+
+"cotton_disease_1":"Wilt",
+"cotton_disease_2":"Leaf Curl",
+"cotton_disease_3":"Boll Rot",
+
+"cotton_pest_1":"Pink Bollworm",
+"cotton_pest_2":"Whitefly",
+"cotton_pest_3":"Aphids",
+
+"cotton_prevention_1":"Use certified seed",
+"cotton_prevention_2":"Inspect crop regularly",
+"cotton_prevention_3":"Follow crop rotation",
+"cotton_prevention_4":"Use Integrated Pest Management (IPM)",
+
+"cotton_harvesting":"October – January",
+"cotton_maturity":"Fully opened white cotton bolls.",
+"cotton_yield":"18–25 Quintals/Hectare",
+"cotton_storage":"Store cotton in a clean and dry place.",
+
+"cotton_tip":"Monitor pink bollworm regularly and avoid excessive nitrogen application.",
+
+"groundnut_badge":"🥜 Oilseed Crop",
+"groundnut_title":"Groundnut",
+"groundnut_intro":"Groundnut is an important oilseed crop grown throughout India. It performs best in warm climates with sandy loam soil and good drainage.",
+
+"groundnut_scientific_name":"Arachis hypogaea",
+"groundnut_family":"Fabaceae",
+"groundnut_crop_type":"Oilseed Crop",
+"groundnut_season":"Kharif",
+"groundnut_duration":"110–130 Days",
+
+"groundnut_soil":"Well-drained sandy loam soil.",
+"groundnut_climate":"Warm climate with moderate rainfall.",
+"groundnut_temperature":"25°C – 30°C",
+"groundnut_rainfall":"50–75 cm",
+"groundnut_sowing":"June – July",
+"groundnut_seed_rate":"100–125 kg/hectare",
+"groundnut_irrigation":"Provide irrigation during flowering and pod formation.",
+"groundnut_fertilizer":"Apply farmyard manure along with balanced NPK fertilizer.",
+
+"groundnut_disease_1":"Leaf Spot",
+"groundnut_disease_2":"Rust",
+"groundnut_disease_3":"Stem Rot",
+
+"groundnut_pest_1":"Leaf Miner",
+"groundnut_pest_2":"Aphids",
+"groundnut_pest_3":"Termites",
+
+"groundnut_prevention_1":"Use healthy seeds",
+"groundnut_prevention_2":"Maintain field sanitation",
+"groundnut_prevention_3":"Avoid waterlogging",
+"groundnut_prevention_4":"Use recommended fungicides when required",
+
+"groundnut_harvesting":"September – October",
+"groundnut_maturity":"Pods become fully mature and shells harden.",
+"groundnut_yield":"20–30 Quintals/Hectare",
+"groundnut_storage":"Dry pods properly before storing.",
+
+"groundnut_tip":"Harvest only after full maturity and dry the pods well before storage.",
+
+"calendar_badge": "📅 Farming Calendar",
+
+"crop_intro_badge": "Smart Agriculture",
+"crop_intro_title": "Grow Better with Scientific Farming",
+"crop_intro_description": "AgriSmart provides complete information about major crops including cultivation, irrigation, fertilizers, crop protection, harvesting and expert farming guidance.",
+
+"crop_nav_badge": "🌱 Major Crops",
+"crop_nav_title": "Select Your Crop",
+"crop_nav_description": "Click on any crop below to view complete farming information.",
+
+"wheat_name": "Wheat",
+"rice_name": "Rice",
+"cotton_name": "Cotton",
+"groundnut_name": "Groundnut",
+
+"sowing_time": "Sowing",
+
+"faq_badge": "❓ FAQ",
+
+"faq_q4": "How can crop diseases be prevented?",
+"faq_a4": "Use certified seeds, follow crop rotation, inspect fields regularly and apply recommended pesticides when necessary."
+
+}

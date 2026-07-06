@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ==========================================
+                    BASIC META
+    =========================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta http-equiv="X-UA-Compatible"
+          content="IE=edge">
+
+    <!-- ==========================================
+                    SEO
+    =========================================== -->
+
+    <title data-lang="weather_meta_title">
+
+        Weather | AgriSmart
+
+    </title>
+
+    <meta name="description"
+          content="Live weather forecast with agricultural advisory for smart farming.">
+
+    <meta name="author"
+          content="Krish Patel">
+
+    <meta name="theme-color"
+          content="#2E7D32">
+
+    <!-- ==========================================
+                    FAVICON
+    =========================================== -->
+
+    <link rel="icon"
+          href="favicon.png">
+
+    <!-- ==========================================
+                GOOGLE FONTS
+    =========================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- ==========================================
+                    BOXICONS
+    =========================================== -->
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
+
+    <!-- ==========================================
+                    CSS
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="stylesheet"
+          href="weather.css">
+
+</head>
+
+<body>
+<!-- ==========================================
+                HEADER
+========================================== -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <!-- Logo -->
+
+        <a href="index.html"
+           class="logo">
+
+            <img src="logo.png"
+                 alt="AgriSmart Logo">
+
+            <span data-lang="logo_text">
+                AgriSmart
+            </span>
+
+        </a>
+
+        <!-- Navigation -->
+
+        <ul class="nav-menu">
+
+            <li>
+                <a href="index.html"
+                   class="nav-link active"
+                   data-lang="nav_home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="crops.html"
+                   class="nav-link"
+                   data-lang="nav_crops">
+                    Crops
+                </a>
+            </li>
+
+            <li>
+                <a href="weather.html"
+                   class="nav-link active"
+                   data-lang="nav_weather">
+                    Weather
+                </a>
+            </li>
+
+            <li>
+                <a href="market.html"
+                   class="nav-link"
+                   data-lang="nav_market">
+                    Market
+                </a>
+            </li>
+
+            <li>
+                <a href="schemes.html"
+                   class="nav-link"
+                   data-lang="nav_schemes">
+                    Schemes
+                </a>
+            </li>
+
+            <li>
+                <a href="equipment.html"
+                   class="nav-link"
+                   data-lang="nav_equipment">
+                    Equipment
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html"
+                   class="nav-link"
+                   data-lang="nav_about">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html"
+                   class="nav-link"
+                   data-lang="nav_contact">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Right Side -->
+
+        <div class="nav-right">
+
+            <!-- Language Switcher -->
+
+            <div class="language-switcher">
+
+                <button class="language-btn active"
+                        data-language="en">
+                    EN
+                </button>
+
+                <button class="language-btn"
+                        data-language="gu">
+                    ગુ
+                </button>
+
+            </div>
+
+            <!-- Theme -->
+
+            <button class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Toggle Theme">
+
+                <i class="bx bx-moon"></i>
+
+            </button>
+
+            <!-- Mobile Menu -->
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open Menu">
+
+                <i class="bx bx-menu"></i>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+<!-- ==========================================
+                HERO
+========================================== -->
+
+<section class="weather-hero">
+
+    <div class="weather-overlay"></div>
+
+    <div class="container">
+
+        <div class="weather-hero-content">
+
+            <span class="hero-badge"
+                  data-lang="weather_badge">
+
+                🌦 Live Weather Updates
+
+            </span>
+
+            <h1 data-lang="weather_title">
+
+                Smart Weather Forecast
+
+            </h1>
+
+            <p data-lang="weather_description">
+
+                Get accurate weather forecasts,
+                rainfall prediction,
+                temperature,
+                humidity and farming advice
+                for better agricultural planning.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#weather-search"
+                   class="primary-btn"
+                   data-lang="weather_check">
+
+                    Check Weather
+
+                </a>
+
+                <a href="#forecast"
+                   class="secondary-btn"
+                   data-lang="weather_forecast">
+
+                    View Forecast
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            WEATHER SEARCH
+========================================== -->
+
+<section class="weather-search section"
+         id="weather-search">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="search_subtitle">
+
+                Search
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="search_title">
+
+                Search Weather
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="search_description">
+
+                Search any city to get
+                live weather information,
+                forecasts and agricultural
+                recommendations.
+
+            </p>
+
+        </div>
+
+        <div class="weather-search-box">
+
+            <input
+
+                type="text"
+
+                id="cityInput"
+
+                placeholder="Enter City Name"
+
+                data-lang-placeholder="search_placeholder">
+
+            <button
+
+                id="searchBtn"
+
+                class="primary-btn"
+
+                data-lang="search_button">
+
+                Search
+
+            </button>
+
+            <button
+
+                id="locationBtn"
+
+                class="secondary-btn">
+
+                <i class='bx bx-current-location'></i>
+
+                <span data-lang="current_location">
+
+                    Current Location
+
+                </span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+        CURRENT WEATHER
+========================================== -->
+
+<section class="current-weather section">
+
+    <div class="container">
+
+        <div id="currentWeather">
+
+            <!-- Generated by weather.js -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+        WEATHER DASHBOARD
+========================================== -->
+
+<section class="weather-dashboard section"
+         id="dashboard">
+
+    <div class="container">
+
+        <!-- Main Weather Card -->
+
+        <div class="current-weather-card">
+
+            <div class="weather-left">
+
+                <img id="weatherIcon"
+                     src="weather/sun.png"
+                     alt="Weather Icon">
+
+                <h2 id="temperature">
+
+                    --°C
+
+                </h2>
+
+                <p id="weatherCondition">
+
+                    Loading...
+
+                </p>
+
+            </div>
+
+            <div class="weather-right">
+
+                <h3 id="cityName">
+
+                    Rajkot
+
+                </h3>
+
+                <p>
+
+                    <strong data-lang="feels_like">
+
+                        Feels Like
+
+                    </strong>
+
+                    :
+
+                    <span id="feelsLike">
+
+                        --°C
+
+                    </span>
+
+                </p>
+
+                <p>
+
+                    <strong data-lang="last_updated">
+
+                        Last Updated
+
+                    </strong>
+
+                    :
+
+                    <span id="lastUpdated">
+
+                        --
+
+                    </span>
+
+                </p>
+
+                <p>
+
+                    <strong data-lang="weather_status">
+
+                        Status
+
+                    </strong>
+
+                    :
+
+                    <span id="weatherStatus">
+
+                        --
+
+                    </span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Weather Highlights -->
+
+        <div class="weather-highlights">
+
+            <div class="weather-card">
+
+                <i class='bx bx-water'></i>
+
+                <h4 data-lang="humidity">
+
+                    Humidity
+
+                </h4>
+
+                <span id="humidity">
+
+                    --%
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-wind'></i>
+
+                <h4 data-lang="wind_speed">
+
+                    Wind Speed
+
+                </h4>
+
+                <span id="windSpeed">
+
+                    -- km/h
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-show'></i>
+
+                <h4 data-lang="visibility">
+
+                    Visibility
+
+                </h4>
+
+                <span id="visibility">
+
+                    -- km
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-line-chart'></i>
+
+                <h4 data-lang="pressure">
+
+                    Pressure
+
+                </h4>
+
+                <span id="pressure">
+
+                    -- hPa
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-sun'></i>
+
+                <h4 data-lang="sunrise">
+
+                    Sunrise
+
+                </h4>
+
+                <span id="sunrise">
+
+                    --
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-moon'></i>
+
+                <h4 data-lang="sunset">
+
+                    Sunset
+
+                </h4>
+
+                <span id="sunset">
+
+                    --
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-cloud-rain'></i>
+
+                <h4 data-lang="rain_probability">
+
+                    Rain Chance
+
+                </h4>
+
+                <span id="rainChance">
+
+                    --%
+
+                </span>
+
+            </div>
+
+            <div class="weather-card">
+
+                <i class='bx bx-sun'></i>
+
+                <h4 data-lang="uv_index">
+
+                    UV Index
+
+                </h4>
+
+                <span id="uvIndex">
+
+                    --
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            24 HOUR FORECAST
+========================================== -->
+
+<section class="hourly-forecast section"
+         id="forecast">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="hourly_subtitle">
+
+                Today
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="hourly_title">
+
+                24-Hour Weather Forecast
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="hourly_description">
+
+                View the weather forecast for the next
+                24 hours to plan your farming activities.
+
+            </p>
+
+        </div>
+
+        <div id="hourlyForecast"
+             class="hourly-forecast-wrapper">
+
+            <!-- Generated by weather.js -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            5 DAY FORECAST
+========================================== -->
+
+<section class="weekly-forecast section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="weekly_subtitle">
+
+                Upcoming Weather
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="weekly_title">
+
+                5-Day Forecast
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="weekly_description">
+
+                Check the weather forecast for the next
+                five days and prepare your farming schedule.
+
+            </p>
+
+        </div>
+
+        <div id="weeklyForecast"
+             class="weekly-forecast-grid">
+
+            <!-- Generated by weather.js -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            FARMING ADVISORY
+========================================== -->
+
+<section class="farming-advisory section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="advisory_subtitle">
+
+                Agriculture
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="advisory_title">
+
+                Smart Farming Advisory
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="advisory_description">
+
+                Weather-based recommendations help farmers
+                take better decisions for irrigation,
+                pesticide spraying and harvesting.
+
+            </p>
+
+        </div>
+
+        <div class="advisory-grid">
+
+            <div class="advisory-card">
+
+                <i class='bx bx-water'></i>
+
+                <h3 data-lang="irrigation_title">
+
+                    Irrigation
+
+                </h3>
+
+                <p id="irrigationAdvice">
+
+                    --
+
+                </p>
+
+            </div>
+
+            <div class="advisory-card">
+
+                <i class='bx bx-spray-can'></i>
+
+                <h3 data-lang="spraying_title">
+
+                    Spraying
+
+                </h3>
+
+                <p id="sprayingAdvice">
+
+                    --
+
+                </p>
+
+            </div>
+
+            <div class="advisory-card">
+
+                <i class='bx bx-leaf'></i>
+
+                <h3 data-lang="harvesting_title">
+
+                    Harvesting
+
+                </h3>
+
+                <p id="harvestingAdvice">
+
+                    --
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            WEATHER SAFETY TIPS
+========================================== -->
+
+<section class="weather-tips section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="tips_subtitle">
+
+                Safety Tips
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="tips_title">
+
+                Weather Protection Tips
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="tips_description">
+
+                Follow these simple tips to protect
+                yourself and your crops from
+                changing weather conditions.
+
+            </p>
+
+        </div>
+
+        <div class="tips-grid">
+
+            <div class="tip-card">
+
+                <i class='bx bx-sun'></i>
+
+                <h3 data-lang="tip_heat_title">
+
+                    High Temperature
+
+                </h3>
+
+                <p data-lang="tip_heat_description">
+
+                    Irrigate crops during early morning
+                    or evening to reduce water loss.
+
+                </p>
+
+            </div>
+
+            <div class="tip-card">
+
+                <i class='bx bx-cloud-rain'></i>
+
+                <h3 data-lang="tip_rain_title">
+
+                    Heavy Rain
+
+                </h3>
+
+                <p data-lang="tip_rain_description">
+
+                    Ensure proper drainage to prevent
+                    waterlogging in fields.
+
+                </p>
+
+            </div>
+
+            <div class="tip-card">
+
+                <i class='bx bx-wind'></i>
+
+                <h3 data-lang="tip_wind_title">
+
+                    Strong Wind
+
+                </h3>
+
+                <p data-lang="tip_wind_description">
+
+                    Avoid spraying pesticides during
+                    strong winds and support young plants.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+                    FAQ
+========================================== -->
+
+<section class="faq-section section"
+         id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle"
+                  data-lang="weather_faq_subtitle">
+
+                Questions
+
+            </span>
+
+            <h2 class="section-title"
+                data-lang="weather_faq_title">
+
+                Frequently Asked Questions
+
+            </h2>
+
+            <p class="section-description"
+               data-lang="weather_faq_description">
+
+                Find answers to common questions
+                related to weather forecasts
+                and agriculture.
+
+            </p>
+
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    <span data-lang="weather_faq_q1">
+
+                        How often is weather data updated?
+
+                    </span>
+
+                    <i class='bx bx-plus'></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p data-lang="weather_faq_a1">
+
+                        Weather information is updated
+                        regularly using the OpenWeatherMap API.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    <span data-lang="weather_faq_q2">
+
+                        Why is weather important for farming?
+
+                    </span>
+
+                    <i class='bx bx-plus'></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p data-lang="weather_faq_a2">
+
+                        Weather affects irrigation,
+                        sowing, spraying,
+                        harvesting and overall crop growth.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+
+                    <span data-lang="weather_faq_q3">
+
+                        Can I search weather for any city?
+
+                    </span>
+
+                    <i class='bx bx-plus'></i>
+
+                </button>
+
+                <div class="faq-answer">
+
+                    <p data-lang="weather_faq_a3">
+
+                        Yes. Simply enter the city name
+                        and click the Search button.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+                CALL TO ACTION
+========================================== -->
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <div class="cta-content">
+
+            <span class="cta-subtitle"
+                  data-lang="weather_cta_subtitle">
+
+                Stay Updated
+
+            </span>
+
+            <h2 data-lang="weather_cta_title">
+
+                Make Better Farming Decisions
+
+            </h2>
+
+            <p data-lang="weather_cta_description">
+
+                Check weather every day before
+                irrigation, spraying and harvesting
+                to improve crop productivity.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="market.html"
+                   class="primary-btn"
+                   data-lang="weather_cta_market">
+
+                    Market Prices
+
+                </a>
+
+                <a href="schemes.html"
+                   class="secondary-btn"
+                   data-lang="weather_cta_schemes">
+
+                    Government Schemes
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ==========================================
+                FOOTER
+========================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <!-- About -->
+
+            <div class="footer-column">
+
+                <div class="footer-logo">
+
+                    <img src="logo.png"
+                         alt="AgriSmart Logo">
+
+                    <h2>
+
+                        AgriSmart
+
+                    </h2>
+
+                </div>
+
+                <p data-lang="footer_about">
+
+                    AgriSmart is a modern agriculture portal
+                    created to help farmers with reliable
+                    crop guidance, weather information,
+                    market prices and government schemes.
+
+                </p>
+
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="footer-column">
+
+                <h3 data-lang="footer_links">
+
+                    Quick Links
+
+                </h3>
+
+                <ul>
+
+                    <li><a href="index.html" data-lang="nav_home">Home</a></li>
+
+                    <li><a href="crops.html" data-lang="nav_crops">Crops</a></li>
+
+                    <li><a href="weather.html" data-lang="nav_weather">Weather</a></li>
+
+                    <li><a href="market.html" data-lang="nav_market">Market</a></li>
+
+                    <li><a href="schemes.html" data-lang="nav_schemes">Schemes</a></li>
+
+                    <li><a href="equipment.html" data-lang="nav_equipment">Equipment</a></li>
+
+                    <li><a href="about.html" data-lang="nav_about">About</a></li>
+
+                    <li><a href="contact.html" data-lang="nav_contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="footer-column">
+
+                <h3 data-lang="footer_contact">
+
+                    Contact
+
+                </h3>
+
+                <p>
+
+                    <i class='bx bx-user'></i>
+
+                    Krish Patel
+
+                </p>
+
+                <p>
+
+                    <i class='bx bx-envelope'></i>
+
+                    krishbhuva789@gmail.com
+
+                </p>
+
+                <p>
+
+                    <i class='bx bx-phone'></i>
+
+                    +91 9313470432
+
+                </p>
+
+                <p>
+
+                    <i class='bx bx-map'></i>
+
+                    <span data-lang="footer_location">
+
+                        Bhesan, Junagadh, Gujarat
+
+                    </span>
+
+                </p>
+
+            </div>
+
+            <!-- Social -->
+
+            <div class="footer-column">
+
+                <h3 data-lang="footer_follow">
+
+                    Follow Me
+
+                </h3>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/kri738"
+                       target="_blank"
+                       aria-label="GitHub">
+
+                        <i class='bx bxl-github'></i>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/krish-bhuva-7693902a6?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                       target="_blank"
+                       aria-label="LinkedIn">
+
+                        <i class='bx bxl-linkedin-square'></i>
+
+                    </a>
+
+                    <a href="https://www.instagram.com/krish_bhuva_2007?igsh=YXJuZmd0b3phcnRn"
+                       target="_blank"
+                       aria-label="Instagram">
+
+                        <i class='bx bxl-instagram'></i>
+
+                    </a>
+
+                    <a href="https://kri738.github.io/portfolio/"
+                       target="_blank"
+                       aria-label="Portfolio">
+
+                        <i class='bx bx-globe'></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+
+            <p data-lang="footer_copyright">
+
+                © 2026 AgriSmart. All Rights Reserved.
+
+            </p>
+
+            <p data-lang="footer_developer">
+
+                Designed & Developed by Krish Patel
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ==========================================
+            BACK TO TOP
+========================================== -->
+
+<button id="backToTop"
+        class="back-to-top"
+        aria-label="Back To Top">
+
+    <i class='bx bx-up-arrow-alt'></i>
+
+</button>
+
+<!-- ==========================================
+                JAVASCRIPT
+========================================== -->
+
+<script src="language.js"></script>
+
+<script src="main.js"></script>
+
+<script src="weather.js"></script>
+
+</body>
+</html>

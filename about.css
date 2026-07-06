@@ -1,0 +1,834 @@
+/*==================================================
+            AGRISMART - ABOUT.CSS
+        Developer : Krish Patel
+        Version : 1.0
+====================================================*/
+
+/*==================================================
+                VARIABLES
+====================================================*/
+
+:root{
+
+    --about-primary:#2E7D32;
+    --about-secondary:#43A047;
+    --about-accent:#66BB6A;
+
+    --about-bg:#F7FBF8;
+    --about-card:#FFFFFF;
+
+    --about-text:#1F2937;
+    --about-light:#6B7280;
+
+    --about-border:rgba(46,125,50,.12);
+
+    --about-shadow:
+        0 18px 40px rgba(46,125,50,.10);
+
+    --about-radius:22px;
+
+    --about-transition:.35s ease;
+
+}
+
+/*==================================================
+                COMMON
+====================================================*/
+
+.about-hero,
+.about-story,
+.mission-vision,
+.core-values,
+.about-features,
+.about-stats,
+.why-choose,
+.future-goals,
+.faq-section,
+.cta-section{
+
+    position:relative;
+
+}
+
+.mission-vision,
+.about-stats{
+
+    background:var(--about-bg);
+
+}
+
+.section-header{
+
+    max-width:760px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+}
+
+.section-subtitle{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    background:#E8F5E9;
+
+    color:var(--about-primary);
+
+    font-weight:700;
+
+}
+
+.section-title{
+
+    margin-top:18px;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    color:var(--about-text);
+
+    font-weight:800;
+
+}
+
+.section-description{
+
+    margin-top:18px;
+
+    color:var(--about-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                HERO
+====================================================*/
+
+.about-hero{
+
+    position:relative;
+
+    min-height:75vh;
+
+    display:flex;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(
+
+        rgba(0,0,0,.65),
+
+        rgba(0,0,0,.65)
+
+    ),
+
+    url("about-banner.jpg")
+
+    center/cover no-repeat;
+
+}
+
+.about-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(
+
+        circle at top right,
+
+        rgba(102,187,106,.25),
+
+        transparent 60%
+
+    );
+
+}
+
+.about-hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:760px;
+
+    color:#fff;
+
+}
+
+.about-hero h1{
+
+    font-size:clamp(3rem,6vw,4.8rem);
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:#fff;
+
+    text-shadow:
+
+        0 5px 15px rgba(0,0,0,.4);
+
+}
+
+.about-hero p{
+
+    margin-top:25px;
+
+    line-height:1.9;
+
+    color:#F5F5F5;
+
+    text-shadow:
+
+        0 2px 10px rgba(0,0,0,.35);
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+                ABOUT STORY
+====================================================*/
+
+.about-story{
+
+    background:#FFFFFF;
+
+}
+
+/*==================================================
+            ABOUT STORY
+====================================================*/
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.about-image{
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:var(--about-shadow);
+
+}
+
+.about-image img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:24px;
+
+    transition:.5s ease;
+
+}
+
+.about-image:hover img{
+
+    transform:scale(1.06);
+
+}
+
+.about-content p{
+
+    margin-top:20px;
+
+    color:var(--about-light);
+
+    line-height:1.9;
+
+}
+
+/*==================================================
+        GUIDE GRID
+====================================================*/
+
+.guide-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/*==================================================
+            GUIDE CARD
+====================================================*/
+
+.guide-card{
+
+    background:var(--about-card);
+
+    border:1px solid var(--about-border);
+
+    border-radius:24px;
+
+    padding:35px 30px;
+
+    text-align:center;
+
+    box-shadow:var(--about-shadow);
+
+    transition:var(--about-transition);
+
+}
+
+.guide-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+        0 28px 50px
+
+        rgba(46,125,50,.18);
+
+}
+
+.guide-card i{
+
+    width:80px;
+
+    height:80px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:0 auto 25px;
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.10);
+
+    color:var(--about-primary);
+
+    font-size:2.6rem;
+
+    transition:var(--about-transition);
+
+}
+
+.guide-card:hover i{
+
+    background:var(--about-primary);
+
+    color:#fff;
+
+    transform:rotate(8deg) scale(1.1);
+
+}
+
+.guide-card h3{
+
+    font-size:1.45rem;
+
+    color:var(--about-text);
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.guide-card p{
+
+    color:var(--about-light);
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+        SECTION BACKGROUNDS
+====================================================*/
+
+.mission-vision{
+
+    background:var(--about-bg);
+
+}
+
+.core-values{
+
+    background:#FFFFFF;
+
+}
+
+/*==================================================
+            ABOUT FEATURES
+====================================================*/
+
+.about-features{
+
+    background:var(--about-bg);
+
+}
+
+/*==================================================
+            STATS SECTION
+====================================================*/
+
+.about-stats{
+
+    padding:90px 0;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+}
+
+.stat-card{
+
+    background:var(--about-card);
+
+    border:1px solid var(--about-border);
+
+    border-radius:24px;
+
+    padding:40px 25px;
+
+    text-align:center;
+
+    box-shadow:var(--about-shadow);
+
+    transition:var(--about-transition);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 28px 50px
+        rgba(46,125,50,.18);
+
+}
+
+.stat-card h2{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    color:var(--about-primary);
+
+    margin-bottom:12px;
+
+}
+
+.stat-card p{
+
+    color:var(--about-light);
+
+    font-weight:600;
+
+    line-height:1.6;
+
+}
+
+/*==================================================
+            WHY CHOOSE US
+====================================================*/
+
+.why-choose{
+
+    background:#FFFFFF;
+
+}
+
+/*==================================================
+            FUTURE GOALS
+====================================================*/
+
+.future-goals{
+
+    background:var(--about-bg);
+
+}
+
+/*==================================================
+        FEATURES & FUTURE ICON COLORS
+====================================================*/
+
+.about-features .guide-card i{
+
+    color:#2E7D32;
+
+}
+
+.why-choose .guide-card i{
+
+    color:#1565C0;
+
+}
+
+.future-goals .guide-card i{
+
+    color:#8E24AA;
+
+}
+
+.about-features .guide-card:hover i,
+
+.why-choose .guide-card:hover i,
+
+.future-goals .guide-card:hover i{
+
+    color:#FFFFFF;
+
+}
+
+/*==================================================
+        FEATURE CARD ANIMATION
+====================================================*/
+
+.about-features .guide-card,
+
+.why-choose .guide-card,
+
+.future-goals .guide-card,
+
+.stat-card{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+/*==================================================
+                    FAQ
+====================================================*/
+
+.faq-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faq-item{
+
+    background:var(--about-card);
+
+    border:1px solid var(--about-border);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:20px;
+
+    box-shadow:var(--about-shadow);
+
+}
+
+.faq-question{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 28px;
+
+    font-size:1.05rem;
+
+    font-weight:600;
+
+    color:var(--about-text);
+
+    transition:var(--about-transition);
+
+}
+
+.faq-question:hover{
+
+    color:var(--about-primary);
+
+}
+
+.faq-question i{
+
+    font-size:1.5rem;
+
+    color:var(--about-primary);
+
+    transition:.3s;
+
+}
+
+.faq-answer{
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:max-height .35s ease;
+
+}
+
+.faq-answer p{
+
+    padding:0 28px 24px;
+
+    color:var(--about-light);
+
+    line-height:1.8;
+
+}
+
+.faq-item.active .faq-answer{
+
+    max-height:220px;
+
+}
+
+.faq-item.active .faq-question i{
+
+    transform:rotate(45deg);
+
+}
+
+/*==================================================
+                CTA SECTION
+====================================================*/
+
+.cta-section{
+
+    background:linear-gradient(
+
+        135deg,
+
+        var(--about-primary),
+
+        var(--about-secondary)
+
+    );
+
+    padding:100px 0;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.cta-content{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.cta-subtitle{
+
+    display:inline-block;
+
+    padding:10px 24px;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.15);
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+.cta-content h2{
+
+    font-size:clamp(2rem,4vw,3.2rem);
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+}
+
+.cta-content p{
+
+    max-width:700px;
+
+    margin:0 auto 40px;
+
+    line-height:1.8;
+
+    opacity:.95;
+
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+                RESPONSIVE
+====================================================*/
+
+@media (max-width:992px){
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .guide-grid,
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .cta-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .about-image{
+
+        max-width:500px;
+
+        margin:auto;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .guide-card,
+
+    .stat-card{
+
+        padding:28px 22px;
+
+    }
+
+    .guide-card i{
+
+        width:70px;
+
+        height:70px;
+
+        font-size:2.2rem;
+
+    }
+
+    .stat-card h2{
+
+        font-size:2.4rem;
+
+    }
+
+    .faq-question{
+
+        padding:18px 20px;
+
+        font-size:1rem;
+
+    }
+
+    .faq-answer p{
+
+        padding:0 20px 20px;
+
+    }
+
+}
+
+/*==================================================
+                END OF FILE
+====================================================*/
